@@ -3,7 +3,7 @@
 ## New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in.
+* Users can't create Mics nor make comments without logging in. 
 
 
 ## Hosting on Heroku
@@ -18,7 +18,6 @@
 
 ## Comments
 * Logged in users can create a Mic comment.
-  * Users can write text for a comment.
 * Logged in users can edit comments they own.
 * Logged in users can delete comments they own.
 
